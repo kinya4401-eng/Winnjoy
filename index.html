@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+    
+    <style>
+        body {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+     align-items: center;
+     background-color: aqua;
+        }
+
+        button {
+    background-color: blueviolet;
+    color: aliceblue;
+    border: gold;
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+
+        }
+        button:hover{
+            background-color: antiquewhite;
+        }
+        #formContainer {
+            display: none; 
+            flex-direction: column;
+            gap: 9px;
+            margin-top: 20px;
+        }
+        input {
+            padding: 8px;
+            width: 250px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        form {
+            display: flex;
+            flex-direction: column; 
+            align-items: center;
+        }
+        img{
+            width: 200px;  
+            border-radius: 250px;
+        float: center;
+        }
+    </style>
+</head>
+<body>
+<h1> Login Page </h1>
+        <div className="flex justify-center items-center min-h-screen bg-gray-100">
+        <div className="bg-white shadow-lg rounded-2xl p-8 w-full max-w-md text-center">
+            <div className="flex flex-col items-center mb-6">
+    
+                <h2 classname="text-xl font-semibold text-green-700">HAVEN HOMES</h2>
+                <img src="images/house 1.jpg">
+        </div>
+<a><button onclick="location.href='signup.html'">Sign Up</button></a>
+if you dont have an account<a><button onclick="location.href='signin.html'">Sign In</button></a>
+</html>
